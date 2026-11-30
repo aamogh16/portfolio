@@ -31,7 +31,27 @@ export type Experience = {
 
 export const experience: Experience[] = [
   {
-    role: 'Software Engineer Intern — Petehealth Storefront',
+    role: 'Software Engineer Intern — Agent 365',
+    company: 'Microsoft',
+    href: 'https://www.microsoft.com',
+    period: 'Summer 2027',
+    location: 'Redmond, WA',
+    tag: 'incoming',
+  },
+  {
+    role: 'Software Development Engineer Co-op — Scanless Technology',
+    company: 'Amazon Robotics',
+    href: 'https://www.amazon.science/research-areas/robotics',
+    period: 'Oct 2026 — Present',
+    location: 'Westborough, MA',
+    bullets: [
+      'Building Java and TypeScript data collection services orchestrating camera image and video capture across 10,000+ vision workcells in Amazon\'s fulfillment network.',
+      'Owning long-term optimization of DTS, the C++ service that processes captured workcell data at scale.',
+    ],
+    stack: ['Java', 'TypeScript', 'C++', 'AWS'],
+  },
+  {
+    role: 'Software Engineer Intern — Pethealth Storefront',
     company: 'Chewy',
     href: 'https://chewy.com',
     period: 'Jun 2026 — Aug 2026',
@@ -43,7 +63,7 @@ export const experience: Experience[] = [
     stack: ['Agentic AI', 'Spring Boot', 'React', 'TypeScript'],
   },
   {
-    role: 'Software Engineer Co-op',
+    role: 'Software Engineer Co-op — Fixed Income Platform',
     company: 'Wellington Management',
     href: 'https://www.wellington.com',
     period: 'Jan 2026 — Jun 2026',
@@ -89,7 +109,7 @@ export const experience: Experience[] = [
     period: 'Aug 2024 — May 2028',
     location: 'Boston, MA',
     detail:
-      '4.0 GPA. Coursework: Object Oriented Design, Databases, Data Structures + Algorithms, Fundamentals of Computer Science I/II, Cloud Computing, Foundations of Data Science, Intro to Cybersecurity.',
+      '3.98 GPA. Coursework: Object Oriented Design, Databases, Data Structures + Algorithms, Fundamentals of Computer Science I/II, Cloud Computing, Foundations of Data Science, Intro to Cybersecurity.',
     involvement: [
       { role: 'Honors Scholar', org: 'John Martinson Honors Program' },
       { role: 'Vice President', org: 'NU UTSAV' },
@@ -139,13 +159,14 @@ export const projects: Project[] = [
     href: 'https://shield-threat-analysis.vercel.app/docs',
     repo: 'https://github.com/aamogh16/shield-threat-analysis',
     year: 2025,
-    stack: ['Python', 'FastAPI', 'SQLAlchemy', 'Gemini API', 'SQLite', 'Pydantic'],
+    stack: ['Python', 'PyTorch', 'FastAPI', 'SQLAlchemy', 'Gemini API', 'SQLite', 'Pydantic'],
     description: [
       'S.H.I.E.L.D. is a threat-monitoring platform that pulls 300+ news articles per day from NewsAPI, runs them through Gemini for classification and severity scoring, and exposes the results behind a clean REST API for downstream consumers.',
       'The pipeline handles the unglamorous parts of an LLM-backed system: deduplication, batched calls to stay within rate limits, scheduled hourly processing, and a human-review path for ambiguous flags.',
     ],
     highlights: [
       'Processes 300+ articles per day with deduplication and batched LLM calls',
+      'PyTorch text classifier pre-screens articles before ingestion, cutting Gemini API calls by 35% while holding 90%+ classification accuracy',
       'REST API with 8+ endpoints for retrieval, filtering, and human review',
       'APScheduler-based hourly monitoring; 15–20 articles per run with 1–10 severity scoring',
       'Strict request/response validation with Pydantic',

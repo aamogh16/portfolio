@@ -513,7 +513,7 @@ export async function run(input: string, ctx: CmdContext): Promise<void> {
           `  │     builder      │   Stack    TS · Go · Python · React · SQL`,
           `  │                  │   Theme    ${themeLabel}`,
           `  └──────────────────┘   School   Northeastern · CS '28`,
-          `                         GPA      4.0`,
+          `                         GPA      3.98`,
           `                         GitHub   ${githubHref}`,
         ].join('\n'),
       })
