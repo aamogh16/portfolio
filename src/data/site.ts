@@ -2,7 +2,7 @@ export const site = {
   name: 'Amogh Athimamula',
   handle: 'amogh',
   host: 'amoghathimamula.com',
-  tagline: 'engineer, soccer player, claude coder.',
+  tagline: 'SDE @ Amazon Robotics | Incoming @ Microsoft',
   email: 'amoghrecruiting@gmail.com',
   socials: [
     { label: 'github', href: 'https://github.com/aamogh16' },

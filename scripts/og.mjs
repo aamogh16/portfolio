@@ -15,7 +15,7 @@ const out = resolve(__dirname, '..', 'public', 'og.png')
 // resvg picks up the local fonts on macOS for serif/mono just fine.
 
 const NAME = 'Amogh Athimamula.'
-const TAGLINE = 'engineer, soccer player, claude coder.'
+const TAGLINE = 'SDE @ Amazon Robotics | Incoming @ Microsoft'
 const HANDLE = 'amogh@amoghathimamula.com'
 const DOMAIN = 'amoghathimamula.com'
 
@@ -39,11 +39,10 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
         font-weight="700"
         fill="#111111">${NAME}</text>
 
-  <!-- italic tagline -->
+  <!-- tagline -->
   <text x="64" y="384"
         font-family="Playfair Display, Georgia, serif"
         font-size="40"
-        font-style="italic"
         fill="#1f1f1f">${TAGLINE}</text>
 
   <!-- bottom: domain -->

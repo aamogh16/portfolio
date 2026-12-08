@@ -63,7 +63,7 @@ export function Hero({ onOpenTerminal }: Props) {
       <h1 className="font-serif text-5xl md:text-7xl leading-[1.05] tracking-tight">
         {site.name}.
       </h1>
-      <p className="mt-6 max-w-prose text-xl md:text-2xl font-serif italic text-ink-soft">
+      <p className="mt-6 max-w-prose text-xl md:text-2xl font-serif text-ink-soft">
         {site.tagline}
       </p>
       <ThinkingEffect />
